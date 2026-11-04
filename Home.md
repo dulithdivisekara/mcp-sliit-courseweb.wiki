@@ -8,11 +8,11 @@ This server provides an open-source bridge connecting modern LLM coding agents (
 
 ## Documentation Index
 
-- **[[Getting Started|[Getting-Started](https://github.com/dulithdivisekara/mcp-sliit-courseweb/wiki/Getting%20Started)]]**: Quick-start guide covering installation, system requirements, and authentication methods.
-- **[[Client Configuration|[Client-Configuration](https://github.com/dulithdivisekara/mcp-sliit-courseweb/wiki/Client%20Configuration)]]**: Integration guides for Google Antigravity, Claude Code, Cursor, Windsurf, and OpenAI Codex.
-- **[[Tool Reference|[Tool-Reference](https://github.com/dulithdivisekara/mcp-sliit-courseweb/wiki/Tool%20Reference)]]**: Exhaustive reference for all 11 MCP tools, detailing inputs, response schemas, and usage examples.
-- **[[Moodle Architecture & RPC|[Moodle-Architecture-and-RPC](https://github.com/dulithdivisekara/mcp-sliit-courseweb/wiki/Moodle%20Architecture%20&%20RPC)]]**: Deep dive into Moodle 4.x reactive state engines, `format_tiles` dynamic rendering, and JSON-RPC endpoints.
-- **[[Troubleshooting & FAQ|[Troubleshooting-and-FAQ](https://github.com/dulithdivisekara/mcp-sliit-courseweb/wiki/Troubleshooting%20&%20FAQ)]]**: Diagnostic solutions for session expirations, WAF blocks, and headless runtime environments.
+- **[[Getting Started|Getting-Started]]**: Quick-start guide covering installation, system requirements, and authentication methods.
+- **[[Client Configuration|Client-Configuration]]**: Integration guides for Google Antigravity, Claude Code, Cursor, Windsurf, and OpenAI Codex.
+- **[[Tool Reference|Tool-Reference]]**: Exhaustive reference for all 11 MCP tools, detailing inputs, response schemas, and usage examples.
+- **[[Moodle Architecture & RPC|Moodle-Architecture-and-RPC]]**: Deep dive into Moodle 4.x reactive state engines, `format_tiles` dynamic rendering, and JSON-RPC endpoints.
+- **[[Troubleshooting & FAQ|Troubleshooting-and-FAQ]]**: Diagnostic solutions for session expirations, WAF blocks, and headless runtime environments.
 
 ---
 
@@ -28,6 +28,6 @@ This server provides an open-source bridge connecting modern LLM coding agents (
 
 ## Community & Contributing
 
-- **Main Repository**: [[kesaruhasun/mcp-sliit-courseweb](https://github.com/kesaruhasun/mcp-sliit-courseweb)](https://github.com/kesaruhasun/mcp-sliit-courseweb)
-- **Fork & Mirror**: [[dulithdivisekara/mcp-sliit-courseweb](https://github.com/dulithdivisekara/mcp-sliit-courseweb)](https://github.com/dulithdivisekara/mcp-sliit-courseweb)
+- **Main Repository**: [kesaruhasun/mcp-sliit-courseweb](https://github.com/kesaruhasun/mcp-sliit-courseweb)
+- **Fork & Mirror**: [dulithdivisekara/mcp-sliit-courseweb](https://github.com/dulithdivisekara/mcp-sliit-courseweb)
 - **License**: MIT License
