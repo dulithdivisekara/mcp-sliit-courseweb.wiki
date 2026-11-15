@@ -21,11 +21,11 @@ The **SLIIT Courseweb Model Context Protocol (MCP) Server** is a high-performanc
 
 | Guide | Description | Target Audience |
 | :--- | :--- | :--- |
-| **[[Getting Started|Getting-Started]]** | Complete setup guide covering installation, prerequisites, and authentication workflows. | New users and quick-start |
-| **[[Client Configuration|Client-Configuration]]** | Setup instructions for Antigravity, Claude Code CLI, Cursor, Windsurf, and Docker. | Developers configuring AI tools |
-| **[[Tool Reference|Tool-Reference]]** | Complete specification for all 11 MCP tools, parameters, schemas, and return formats. | Prompt engineers & LLM agents |
-| **[[Moodle Architecture & RPC|Moodle-Architecture-and-RPC]]** | Deep technical breakdown of Moodle 4.x state engines, `format_tiles`, and WAF bypass. | Core contributors & architects |
-| **[[Troubleshooting & FAQ|Troubleshooting-and-FAQ]]** | Diagnostic recipes for session expirations, Chromium paths, timeouts, and WAF blocks. | Users resolving edge cases |
+| **[Getting Started](Getting-Started)** | Complete setup guide covering installation, prerequisites, and authentication workflows. | New users and quick-start |
+| **[Client Configuration](Client-Configuration)** | Setup instructions for Antigravity, Claude Code CLI, Cursor, Windsurf, and Docker. | Developers configuring AI tools |
+| **[Tool Reference](Tool-Reference)** | Complete specification for all 11 MCP tools, parameters, schemas, and return formats. | Prompt engineers & LLM agents |
+| **[Moodle Architecture & RPC](Moodle-Architecture-and-RPC)** | Deep technical breakdown of Moodle 4.x state engines, `format_tiles`, and WAF bypass. | Core contributors & architects |
+| **[Troubleshooting & FAQ](Troubleshooting-and-FAQ)** | Diagnostic recipes for session expirations, Chromium paths, timeouts, and WAF blocks. | Users resolving edge cases |
 
 ---
 
